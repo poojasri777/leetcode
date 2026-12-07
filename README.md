@@ -136,6 +136,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/poojasri777/leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/poojasri777/leetcode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/poojasri777/leetcode/tree/master/0412-fizz-buzz) |
