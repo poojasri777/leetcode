@@ -13,6 +13,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0046-permutations](https://github.com/poojasri777/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/poojasri777/leetcode/tree/master/0047-permutations-ii) |
 | [0054-spiral-matrix](https://github.com/poojasri777/leetcode/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/poojasri777/leetcode/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/poojasri777/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0198-house-robber](https://github.com/poojasri777/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/poojasri777/leetcode/tree/master/0200-number-of-islands) |
@@ -130,6 +131,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/poojasri777/leetcode/tree/master/0066-plus-one) |
 | [0412-fizz-buzz](https://github.com/poojasri777/leetcode/tree/master/0412-fizz-buzz) |
 | [0633-sum-of-square-numbers](https://github.com/poojasri777/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/poojasri777/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
