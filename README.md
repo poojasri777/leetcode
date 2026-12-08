@@ -49,6 +49,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0202-happy-number](https://github.com/poojasri777/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/poojasri777/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
+| [0771-jewels-and-stones](https://github.com/poojasri777/leetcode/tree/master/0771-jewels-and-stones) |
 | [0997-find-the-town-judge](https://github.com/poojasri777/leetcode/tree/master/0997-find-the-town-judge) |
 | [2540-minimum-common-value](https://github.com/poojasri777/leetcode/tree/master/2540-minimum-common-value) |
 ## Two Pointers
@@ -83,6 +84,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0392-is-subsequence](https://github.com/poojasri777/leetcode/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/poojasri777/leetcode/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/poojasri777/leetcode/tree/master/0443-string-compression) |
+| [0771-jewels-and-stones](https://github.com/poojasri777/leetcode/tree/master/0771-jewels-and-stones) |
 | [0917-reverse-only-letters](https://github.com/poojasri777/leetcode/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poojasri777/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0942-di-string-match](https://github.com/poojasri777/leetcode/tree/master/0942-di-string-match) |
