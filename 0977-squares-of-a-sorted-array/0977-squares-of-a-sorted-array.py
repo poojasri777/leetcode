@@ -7,7 +7,7 @@ class Solution(object):
         m=[]
         for i in nums:
             m.append(i**2)
-        k=m.sort()
+        m.sort()
         return m
     
 
