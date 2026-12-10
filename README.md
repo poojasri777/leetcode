@@ -21,6 +21,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/poojasri777/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/poojasri777/leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/poojasri777/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/poojasri777/leetcode/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/poojasri777/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/poojasri777/leetcode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/poojasri777/leetcode/tree/master/0217-contains-duplicate) |
@@ -56,6 +57,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0001-two-sum](https://github.com/poojasri777/leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/poojasri777/leetcode/tree/master/0049-group-anagrams) |
 | [0160-intersection-of-two-linked-lists](https://github.com/poojasri777/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/poojasri777/leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/poojasri777/leetcode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/poojasri777/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/poojasri777/leetcode/tree/master/0242-valid-anagram) |
@@ -133,6 +135,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0016-3sum-closest](https://github.com/poojasri777/leetcode/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/poojasri777/leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/poojasri777/leetcode/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/poojasri777/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/poojasri777/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/poojasri777/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
@@ -241,6 +244,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/poojasri777/leetcode/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/poojasri777/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 ## Tree
 |  |
@@ -357,9 +361,14 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/poojasri777/leetcode/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/poojasri777/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/poojasri777/leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/poojasri777/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
