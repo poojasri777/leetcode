@@ -3,7 +3,7 @@ class Solution(object):
         """
         :type nums: List[int]
         :rtype: int
-        """
+        
         h_s={}
         for i in nums:
             if i in h_s:
@@ -13,4 +13,10 @@ class Solution(object):
         for key,value in h_s.items():
             if value==1:
                 return key
+                """
+        r=0
+        for i in range(len(nums)):
+            r=r^nums[i]
+        return r
+        
         
