@@ -12,7 +12,7 @@ class Solution(object):
             if nums[r] in v:
                 return True 
             v.add(nums[r])
-            if r-l==k:
+            if r-l>=k:
                 v.remove(nums[l])
                 l+=1
         return False
