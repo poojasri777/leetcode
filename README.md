@@ -26,6 +26,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0198-house-robber](https://github.com/poojasri777/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/poojasri777/leetcode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/poojasri777/leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/poojasri777/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/poojasri777/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/poojasri777/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
@@ -64,6 +65,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0202-happy-number](https://github.com/poojasri777/leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/poojasri777/leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/poojasri777/leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/poojasri777/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/poojasri777/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/poojasri777/leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -220,6 +222,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/poojasri777/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/poojasri777/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/poojasri777/leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/poojasri777/leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
