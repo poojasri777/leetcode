@@ -12,6 +12,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0016-3sum-closest](https://github.com/poojasri777/leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/poojasri777/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/poojasri777/leetcode/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/poojasri777/leetcode/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/poojasri777/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/poojasri777/leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/poojasri777/leetcode/tree/master/0049-group-anagrams) |
@@ -206,6 +207,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/poojasri777/leetcode/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/poojasri777/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/poojasri777/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
