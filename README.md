@@ -8,6 +8,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | ------- |
 | [0001-two-sum](https://github.com/poojasri777/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/poojasri777/leetcode/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/poojasri777/leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/poojasri777/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/poojasri777/leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/poojasri777/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -117,6 +118,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/poojasri777/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/poojasri777/leetcode/tree/master/0006-zigzag-conversion) |
+| [0014-longest-common-prefix](https://github.com/poojasri777/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/poojasri777/leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/poojasri777/leetcode/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/poojasri777/leetcode/tree/master/0205-isomorphic-strings) |
@@ -436,4 +438,8 @@ My LeetCode solutions and coding practice in Java, Python, and C
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/poojasri777/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
