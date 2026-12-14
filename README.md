@@ -149,6 +149,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/poojasri777/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/poojasri777/leetcode/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/poojasri777/leetcode/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/poojasri777/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/poojasri777/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Sorting
@@ -200,6 +201,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0202-happy-number](https://github.com/poojasri777/leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/poojasri777/leetcode/tree/master/0412-fizz-buzz) |
+| [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/poojasri777/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1512-number-of-good-pairs](https://github.com/poojasri777/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/poojasri777/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -263,6 +265,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Recursion
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/poojasri777/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Queue
 |  |
@@ -424,4 +427,8 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | ------- |
 | [0278-first-bad-version](https://github.com/poojasri777/leetcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/poojasri777/leetcode/tree/master/0374-guess-number-higher-or-lower) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
