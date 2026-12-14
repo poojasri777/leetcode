@@ -210,6 +210,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [1512-number-of-good-pairs](https://github.com/poojasri777/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/poojasri777/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2396-strictly-palindromic-number](https://github.com/poojasri777/leetcode/tree/master/2396-strictly-palindromic-number) |
+| [3099-harshad-number](https://github.com/poojasri777/leetcode/tree/master/3099-harshad-number) |
 ## Brainteaser
 |  |
 | ------- |
