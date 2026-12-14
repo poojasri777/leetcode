@@ -199,6 +199,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0066-plus-one](https://github.com/poojasri777/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/poojasri777/leetcode/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/poojasri777/leetcode/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/poojasri777/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/poojasri777/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
@@ -265,6 +266,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/poojasri777/leetcode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/poojasri777/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Queue
@@ -377,6 +379,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 |  |
 | ------- |
 | [0136-single-number](https://github.com/poojasri777/leetcode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/poojasri777/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
 | [0832-flipping-an-image](https://github.com/poojasri777/leetcode/tree/master/0832-flipping-an-image) |
 ## Binary Search Tree
