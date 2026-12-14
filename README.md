@@ -214,6 +214,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0240-search-a-2d-matrix-ii](https://github.com/poojasri777/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/poojasri777/leetcode/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/poojasri777/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0633-sum-of-square-numbers](https://github.com/poojasri777/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/poojasri777/leetcode/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/poojasri777/leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -416,4 +417,5 @@ My LeetCode solutions and coding practice in Java, Python, and C
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/poojasri777/leetcode/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/poojasri777/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
