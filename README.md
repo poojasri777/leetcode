@@ -222,6 +222,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/poojasri777/leetcode/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/poojasri777/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/poojasri777/leetcode/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/poojasri777/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/poojasri777/leetcode/tree/master/0633-sum-of-square-numbers) |
@@ -305,6 +306,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0206-reverse-linked-list](https://github.com/poojasri777/leetcode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/poojasri777/leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/poojasri777/leetcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/poojasri777/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/poojasri777/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Queue
@@ -420,6 +422,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0136-single-number](https://github.com/poojasri777/leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/poojasri777/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/poojasri777/leetcode/tree/master/0342-power-of-four) |
 | [0832-flipping-an-image](https://github.com/poojasri777/leetcode/tree/master/0832-flipping-an-image) |
 ## Binary Search Tree
 |  |
