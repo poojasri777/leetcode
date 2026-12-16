@@ -220,6 +220,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0202-happy-number](https://github.com/poojasri777/leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/poojasri777/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/poojasri777/leetcode/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/poojasri777/leetcode/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/poojasri777/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
@@ -231,6 +232,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/poojasri777/leetcode/tree/master/0292-nim-game) |
 | [2396-strictly-palindromic-number](https://github.com/poojasri777/leetcode/tree/master/2396-strictly-palindromic-number) |
 ## Binary Search
 |  |
@@ -483,4 +485,20 @@ My LeetCode solutions and coding practice in Java, Python, and C
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/poojasri777/leetcode/tree/master/0051-n-queens) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/poojasri777/leetcode/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/poojasri777/leetcode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/poojasri777/leetcode/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/poojasri777/leetcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
