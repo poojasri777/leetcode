@@ -5,7 +5,6 @@ class Solution(object):
         i=0
         j=0
         l=[]
-        
         while i<len(nums1)and j<len(nums2):
             if nums1[i]==nums2[j]:
                 l.append(nums1[i])
