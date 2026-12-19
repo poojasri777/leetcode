@@ -98,6 +98,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0350-intersection-of-two-arrays-ii](https://github.com/poojasri777/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/poojasri777/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/poojasri777/leetcode/tree/master/0496-next-greater-element-i) |
+| [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/poojasri777/leetcode/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/poojasri777/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/poojasri777/leetcode/tree/master/0997-find-the-town-judge) |
@@ -152,6 +153,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0392-is-subsequence](https://github.com/poojasri777/leetcode/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/poojasri777/leetcode/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/poojasri777/leetcode/tree/master/0443-string-compression) |
+| [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/poojasri777/leetcode/tree/master/0771-jewels-and-stones) |
 | [0917-reverse-only-letters](https://github.com/poojasri777/leetcode/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poojasri777/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -165,6 +167,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/poojasri777/leetcode/tree/master/0011-container-with-most-water) |
+| [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
 | [0881-boats-to-save-people](https://github.com/poojasri777/leetcode/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poojasri777/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0942-di-string-match](https://github.com/poojasri777/leetcode/tree/master/0942-di-string-match) |
@@ -193,6 +196,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0347-top-k-frequent-elements](https://github.com/poojasri777/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/poojasri777/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/poojasri777/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
 | [0881-boats-to-save-people](https://github.com/poojasri777/leetcode/tree/master/0881-boats-to-save-people) |
 | [0922-sort-array-by-parity-ii](https://github.com/poojasri777/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/poojasri777/leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -489,6 +493,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0169-majority-element](https://github.com/poojasri777/leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/poojasri777/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/poojasri777/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
 | [1512-number-of-good-pairs](https://github.com/poojasri777/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Prefix Sum
 |  |
@@ -550,6 +555,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/poojasri777/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/poojasri777/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/poojasri777/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/poojasri777/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/poojasri777/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
