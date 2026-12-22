@@ -58,6 +58,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0746-min-cost-climbing-stairs](https://github.com/poojasri777/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0766-toeplitz-matrix](https://github.com/poojasri777/leetcode/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/poojasri777/leetcode/tree/master/0832-flipping-an-image) |
+| [0860-lemonade-change](https://github.com/poojasri777/leetcode/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/poojasri777/leetcode/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/poojasri777/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0922-sort-array-by-parity-ii](https://github.com/poojasri777/leetcode/tree/master/0922-sort-array-by-parity-ii) |
@@ -176,6 +177,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0011-container-with-most-water](https://github.com/poojasri777/leetcode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/poojasri777/leetcode/tree/master/0455-assign-cookies) |
 | [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
+| [0860-lemonade-change](https://github.com/poojasri777/leetcode/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/poojasri777/leetcode/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poojasri777/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0942-di-string-match](https://github.com/poojasri777/leetcode/tree/master/0942-di-string-match) |
