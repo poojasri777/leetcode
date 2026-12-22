@@ -176,6 +176,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/poojasri777/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/poojasri777/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/poojasri777/leetcode/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/poojasri777/leetcode/tree/master/0392-is-subsequence) |
@@ -237,6 +238,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0009-palindrome-number](https://github.com/poojasri777/leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/poojasri777/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/poojasri777/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/poojasri777/leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/poojasri777/leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/poojasri777/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
@@ -530,6 +532,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/poojasri777/leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
 ## Trie
 |  |
