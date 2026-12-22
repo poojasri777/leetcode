@@ -176,6 +176,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/poojasri777/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/poojasri777/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/poojasri777/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/poojasri777/leetcode/tree/master/0198-house-robber) |
@@ -237,6 +238,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/poojasri777/leetcode/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/poojasri777/leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/poojasri777/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/poojasri777/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/poojasri777/leetcode/tree/master/0070-climbing-stairs) |
@@ -596,4 +598,8 @@ My LeetCode solutions and coding practice in Java, Python, and C
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/poojasri777/leetcode/tree/master/0973-k-closest-points-to-origin) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/poojasri777/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
