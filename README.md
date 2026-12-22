@@ -22,6 +22,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0051-n-queens](https://github.com/poojasri777/leetcode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/poojasri777/leetcode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/poojasri777/leetcode/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/poojasri777/leetcode/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/poojasri777/leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/poojasri777/leetcode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/poojasri777/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -186,6 +187,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | ------- |
 | [0062-unique-paths](https://github.com/poojasri777/leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/poojasri777/leetcode/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/poojasri777/leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/poojasri777/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/poojasri777/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/poojasri777/leetcode/tree/master/0198-house-robber) |
@@ -361,6 +363,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | ------- |
 | [0054-spiral-matrix](https://github.com/poojasri777/leetcode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/poojasri777/leetcode/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/poojasri777/leetcode/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/poojasri777/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/poojasri777/leetcode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/poojasri777/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
