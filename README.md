@@ -16,6 +16,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0033-search-in-rotated-sorted-array](https://github.com/poojasri777/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/poojasri777/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/poojasri777/leetcode/tree/master/0035-search-insert-position) |
+| [0045-jump-game-ii](https://github.com/poojasri777/leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/poojasri777/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/poojasri777/leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/poojasri777/leetcode/tree/master/0049-group-anagrams) |
@@ -179,6 +180,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/poojasri777/leetcode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/poojasri777/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/poojasri777/leetcode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/poojasri777/leetcode/tree/master/0455-assign-cookies) |
 | [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
@@ -191,6 +193,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/poojasri777/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/poojasri777/leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/poojasri777/leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/poojasri777/leetcode/tree/master/0063-unique-paths-ii) |
