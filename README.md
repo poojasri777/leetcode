@@ -50,6 +50,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0347-top-k-frequent-elements](https://github.com/poojasri777/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/poojasri777/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/poojasri777/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0435-non-overlapping-intervals](https://github.com/poojasri777/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/poojasri777/leetcode/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/poojasri777/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/poojasri777/leetcode/tree/master/0496-next-greater-element-i) |
@@ -184,6 +185,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0045-jump-game-ii](https://github.com/poojasri777/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/poojasri777/leetcode/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/poojasri777/leetcode/tree/master/0134-gas-station) |
+| [0435-non-overlapping-intervals](https://github.com/poojasri777/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/poojasri777/leetcode/tree/master/0455-assign-cookies) |
 | [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
 | [0860-lemonade-change](https://github.com/poojasri777/leetcode/tree/master/0860-lemonade-change) |
@@ -206,6 +208,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0300-longest-increasing-subsequence](https://github.com/poojasri777/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/poojasri777/leetcode/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/poojasri777/leetcode/tree/master/0392-is-subsequence) |
+| [0435-non-overlapping-intervals](https://github.com/poojasri777/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/poojasri777/leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/poojasri777/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/poojasri777/leetcode/tree/master/1137-n-th-tribonacci-number) |
@@ -226,6 +229,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0347-top-k-frequent-elements](https://github.com/poojasri777/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/poojasri777/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/poojasri777/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0435-non-overlapping-intervals](https://github.com/poojasri777/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/poojasri777/leetcode/tree/master/0455-assign-cookies) |
 | [0767-reorganize-string](https://github.com/poojasri777/leetcode/tree/master/0767-reorganize-string) |
 | [0881-boats-to-save-people](https://github.com/poojasri777/leetcode/tree/master/0881-boats-to-save-people) |
