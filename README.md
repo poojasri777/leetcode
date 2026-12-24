@@ -45,6 +45,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0238-product-of-array-except-self](https://github.com/poojasri777/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/poojasri777/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/poojasri777/leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/poojasri777/leetcode/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/poojasri777/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/poojasri777/leetcode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/poojasri777/leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -133,6 +134,7 @@ My LeetCode solutions and coding practice in Java, Python, and C
 | [0160-intersection-of-two-linked-lists](https://github.com/poojasri777/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/poojasri777/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/poojasri777/leetcode/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/poojasri777/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/poojasri777/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/poojasri777/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/poojasri777/leetcode/tree/master/0349-intersection-of-two-arrays) |
